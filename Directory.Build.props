@@ -14,7 +14,7 @@
     <PackageReference
       Include="Microsoft.VisualStudio.Threading.Analyzers"
       PrivateAssets="all"
-      Version="18.12.1"
+      Version="18.13.4"
     />
   </ItemGroup>
 </Project>
